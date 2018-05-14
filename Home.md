@@ -9,10 +9,10 @@ Add the following code:
 > function Decoder(bytes) {
 >
 >  var temperature100 = (bytes[0] << 8) | bytes[1];
-
+>
 >  var humidity100 = (bytes[2] << 8) | bytes[3];
 >
-
+>
 >  return {
 >    temperature: temperature100 / 100.0,
 >    humidity: humidity100 / 100.0
