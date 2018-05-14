@@ -14,9 +14,13 @@ Add the following code:
 >
 >
 >  return {
+>
 >    temperature: temperature100 / 100.0,
+>
 >    humidity: humidity100 / 100.0
+>
 >  };
+>
 > }
 
 ## TTN HTTP Integration
