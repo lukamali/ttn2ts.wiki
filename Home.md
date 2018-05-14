@@ -7,7 +7,7 @@ Example for two float variables:
 
 > // Define variables
 >
-> Byte Data[4]
+> Byte Data[4];
 >
 > int temperature = 22.00;
 >
