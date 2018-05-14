@@ -12,14 +12,7 @@ Add the following code:
 >
 >  var humidity100 = (bytes[2] << 8) | bytes[3];
 >
->
->  return {
->
->    temperature: temperature100 / 100.0,
->
->    humidity: humidity100 / 100.0
->
->  };
+>  return { temperature: temperature100 / 100.0, humidity: humidity100 / 100.0 };
 >
 > }
 
