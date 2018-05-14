@@ -1,10 +1,30 @@
-# ttn2ts
+# LoRaWAN ttn2ts Proxy
 TheThingsNetwork to ThingSpeak Proxy
 
-## TTN Decoder
+## Arduino/Node Payload Data Encoder
+
+Example for two float variables:
+
+> // Define variables
+> Byte Data[4]
+> int temperature = 22.00;
+> int humidity = 45.00;
+>
+> // Translate float value to int 16 bit (*100 get rid of the decimale point)
+> int16_t temperature100 = (int16_t)(temperature * 100);
+> int16_t humidity100 = (int16_t)(humidity * 100);
+>
+> // Shift bits and store the value in Bytes
+> Data[0] = temperature100 >> 8;
+> Data[1] = temperature100 & 0xFF;
+> Data[2] = humidity100 >> 8;
+> Data[3] = humidity100 & 0xFF;
+
+
+## TTN Payload Data Decoder
 Go to "TTN -> Applications -> MY_APPLICATION_NAME -> Payload Formats -> decoder"
 
-Add the following code:
+Add the following code (example for two float variables):
 
 > function Decoder(bytes) {
 >
@@ -15,6 +35,9 @@ Add the following code:
 >  return { temperature: temperature100 / 100.0, humidity: humidity100 / 100.0 };
 >
 > }
+
+Click **Save payload functions**
+
 
 ## TTN HTTP Integration
 
@@ -29,4 +52,4 @@ Add URL (and use your TS API Key and TTN field names):
 
 _Proxy supports up to 8 field parameters._
 
- 
+Click **Save**
