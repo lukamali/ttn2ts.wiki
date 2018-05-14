@@ -18,4 +18,13 @@ Add the following code:
 
 ## TTN HTTP Integration
 
+Go to "TTN -> Applications -> MY_APPLICATION_NAME -> Integrations"
+
+Add integration: **HTTP Integration**
+
+Select Access Key: **default key**
+
+Add URL: 
+> http://mali.si/ttn/?api_key=MY_TS_APY_KEY&field1=temperature&field2=humidity
+
  
