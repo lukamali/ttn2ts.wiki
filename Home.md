@@ -6,18 +6,29 @@ TheThingsNetwork to ThingSpeak Proxy
 Example for two float variables:
 
 > // Define variables
+>
 > Byte Data[4]
+>
 > int temperature = 22.00;
+>
 > int humidity = 45.00;
 >
+>
 > // Translate float value to int 16 bit (*100 get rid of the decimale point)
+>
 > int16_t temperature100 = (int16_t)(temperature * 100);
+>
 > int16_t humidity100 = (int16_t)(humidity * 100);
 >
+>
 > // Shift bits and store the value in Bytes
+>
 > Data[0] = temperature100 >> 8;
+>
 > Data[1] = temperature100 & 0xFF;
+>
 > Data[2] = humidity100 >> 8;
+>
 > Data[3] = humidity100 & 0xFF;
 
 
